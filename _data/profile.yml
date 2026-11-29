@@ -25,8 +25,8 @@ highlights:
     label: Years of experience
   - value: "3"
     label: Cloud platforms
-  - value: "12+"
-    label: Credly badges
+  - value: badge-count   # filled in automatically from badges.json + certifications.yml
+    label: Badges & certifications
 links:
   - name: LinkedIn
     url: https://www.linkedin.com/in/m-saikiran/
