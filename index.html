@@ -62,7 +62,7 @@ layout: null
         <div class="avatar-ring"><img src="{{ p.avatar }}" alt="{{ p.name }}" width="220" height="220"></div>
         <div class="stats">
           {% for h in p.highlights %}
-          <div class="stat"><strong>{{ h.value }}</strong><span>{{ h.label }}</span></div>
+          <div class="stat"><strong>{% if h.value == "badge-count" %}{{ site.data.badges.size | plus: site.data.certifications.size }}{% else %}{{ h.value }}{% endif %}</strong><span>{{ h.label }}</span></div>
           {% endfor %}
         </div>
       </div>
@@ -116,18 +116,21 @@ layout: null
       <h2>Licenses &amp; Certifications</h2>
       <div class="badges featured-badges">
         {% for b in certs %}{% include portfolio-badge.html badge=b %}{% endfor %}
-        {% for c in site.data.certifications %}
-        <a class="card badge" href="{{ c.url | default: '#' }}" target="_blank" rel="noopener">
-          <div class="badge-icon placeholder">🎓</div>
-          <div><h3>{{ c.name }}</h3><p class="issuer">{{ c.issuer }}{% if c.date %} · {{ c.date }}{% endif %}</p><p>{{ c.description }}</p></div>
-        </a>
-        {% endfor %}
+        {% for c in site.data.certifications %}{% include portfolio-badge.html badge=c %}{% endfor %}
       </div>
 
       <h3 class="sub">Badges &amp; Learning</h3>
       <div class="badges">
-        {% for b in learning_badges %}{% include portfolio-badge.html badge=b %}{% endfor %}
+        {% for b in learning_badges limit: 9 %}{% include portfolio-badge.html badge=b %}{% endfor %}
       </div>
+      {% if learning_badges.size > 9 %}
+      <details class="more-badges">
+        <summary>Show {{ learning_badges.size | minus: 9 }} more badges</summary>
+        <div class="badges">
+          {% for b in learning_badges offset: 9 %}{% include portfolio-badge.html badge=b %}{% endfor %}
+        </div>
+      </details>
+      {% endif %}
       {% if site.data.learning.size > 0 %}
       <ul class="learning">
         {% for c in site.data.learning %}

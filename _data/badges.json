@@ -1,0 +1,211 @@
+[
+  {
+    "name": "Accelerate Development with Antigravity",
+    "issuer": "Google Cloud",
+    "kind": "learning",
+    "level": "Intermediate",
+    "date": "Nov 2026",
+    "issued": "2026-11-24",
+    "image": "https://images.credly.com/size/160x160/images/9a9bd5ca-b41b-41ed-82ad-43968d960f62/blob",
+    "url": "https://www.credly.com/badges/c2e166af-b688-46b6-a91a-3df7b333b322",
+    "description": "Complete the Accelerate Development with Antigravity skill badge to demonstrate your proficiency in using the Antigravity IDE for developing agentic workflows."
+  },
+  {
+    "name": "Add Agents to Gemini",
+    "issuer": "Google Cloud",
+    "kind": "learning",
+    "level": "Advanced",
+    "date": "Nov 2026",
+    "issued": "2026-11-24",
+    "image": "https://images.credly.com/size/160x160/images/669a5a5c-066c-4052-8864-ac73afc8bd7f/blob",
+    "url": "https://www.credly.com/badges/c7278906-5ed6-44f0-b8d8-54260488ec3c",
+    "description": "Complete the Add Agents to Gemini skill badge to demonstrate your ability to add agents to Gemini. You will build an agent with Agent Designer."
+  },
+  {
+    "name": "Certified Partner Specialist Gemini Enterprise Agent Development",
+    "issuer": "Google Cloud",
+    "kind": "certification",
+    "level": "Advanced",
+    "date": "Nov 2026",
+    "issued": "2026-11-24",
+    "image": "https://images.credly.com/size/160x160/images/73e93208-0df3-435d-b58c-07c8ee6019d9/blob",
+    "url": "https://www.credly.com/badges/7fb88413-8796-4390-86d8-0ec7bea56c79",
+    "description": "The Certified Partner Specialist: Gemini Enterprise Agent Development certification demonstrates a specialty in working with coding agents using agent-specific skills, building agents using Agent Development Kit (ADK), enhancing their…"
+  },
+  {
+    "name": "Certified Partner Specialist Gemini Enterprise Deployment",
+    "issuer": "Google Cloud",
+    "kind": "certification",
+    "level": "Advanced",
+    "date": "Nov 2026",
+    "issued": "2026-11-24",
+    "image": "https://images.credly.com/size/160x160/images/f874c419-9e95-4db2-85f9-4e45b89833f5/blob",
+    "url": "https://www.credly.com/badges/1dfed30f-607f-406d-8b7c-46f38086daf5",
+    "description": "The Certified Partner Specialist: Gemini Enterprise Deployment certification demonstrates a specialty in preparing for and delivering Gemini Enterprise deployments, including configuring identity providers, data stores & connectors,…"
+  },
+  {
+    "name": "Deploy an Agent with Agent Development Kit (ADK)",
+    "issuer": "Google Cloud",
+    "kind": "learning",
+    "level": "Advanced",
+    "date": "Nov 2026",
+    "issued": "2026-11-24",
+    "image": "https://images.credly.com/size/160x160/images/e9c45e2a-a48e-4686-99df-7de0ccd6dae7/blob",
+    "url": "https://www.credly.com/badges/9fbeefbb-bd5e-4af1-b3c8-3d3d76b70aa5",
+    "description": "Complete the Deploy an Agent with Agent Development Kit (ADK) skill badge to demonstrate your ability to author agents using Agent Development Kit (ADK), deploy those agents to Agent Engine, and call the hosted agent from a web app."
+  },
+  {
+    "name": "Evaluate and Improve Agent Development Kit Agents",
+    "issuer": "Google Cloud",
+    "kind": "learning",
+    "level": "Advanced",
+    "date": "Nov 2026",
+    "issued": "2026-11-24",
+    "image": "https://images.credly.com/size/160x160/images/b1800059-b7de-4065-851d-678287ea0720/blob",
+    "url": "https://www.credly.com/badges/1c3f7650-7a41-49c0-80f1-2fa042d8ce73",
+    "description": "Complete the Evaluate and Improve Agent Development Kit Agents skill badge to demonstrate your ability to use ADK's evaluation tools to \"hill climb\", making measurable, iterative improvements to an agent."
+  },
+  {
+    "name": "Govern Agent Access with Gemini platform",
+    "issuer": "Google Cloud",
+    "kind": "learning",
+    "level": "Advanced",
+    "date": "Nov 2026",
+    "issued": "2026-11-24",
+    "image": "https://images.credly.com/size/160x160/images/fcd340b4-b148-4cd0-9d94-cb9957668ab3/blob",
+    "url": "https://www.credly.com/badges/941c7c78-dd41-4d7c-aaaf-1c8cb62c880b",
+    "description": "Complete the Govern Agent Access with Gemini platform skill badge to demonstrate your ability to set up the ADK environment and prepare the pre-written BigQuery agent code for deployment, deploy the BigQuery agent to Agent Runtime and…"
+  },
+  {
+    "name": "AI Agents with LangGraph",
+    "issuer": "O'Reilly Media",
+    "kind": "learning",
+    "level": "Intermediate",
+    "date": "Oct 2026",
+    "issued": "2026-10-13",
+    "image": "https://images.credly.com/size/160x160/images/68888f49-5fe0-411e-9085-27feb97e6b67/b0e491a0-b418-465b-8539-c77a07337097.png",
+    "url": "https://www.credly.com/badges/32b204ac-8f95-4db6-a97a-5af3dca08543",
+    "description": "The holder of this badge has completed the following course by O'Reilly Media, Inc. The holder of this badge is capable of designing, building, and evaluating sophisticated AI agents using LangGraph, Python, and OpenAI."
+  },
+  {
+    "name": "Agentic AI Production",
+    "issuer": "O'Reilly Media",
+    "kind": "learning",
+    "level": "Intermediate",
+    "date": "Jun 2026",
+    "issued": "2026-06-26",
+    "image": "https://images.credly.com/size/160x160/images/7b36809e-de57-4fad-aead-ed5dc35b77ba/f21f0246-ff2c-456f-884b-08120e9a7dd8.png",
+    "url": "https://www.credly.com/badges/5f18cf63-2a80-47e6-9619-67d4f7d13012",
+    "description": "The holder of this badge has completed the following course by Pearson. The holder of this badge is capable of building, evaluating, and scaling production-ready AI agents from simple workflows to multi-agent systems."
+  },
+  {
+    "name": "Deploy Gemini with Workspace Data Sources and Model Armor",
+    "issuer": "Google Cloud",
+    "kind": "learning",
+    "level": "Intermediate",
+    "date": "Jun 2026",
+    "issued": "2026-06-26",
+    "image": "https://images.credly.com/size/160x160/images/91c79b65-3aab-4bcb-b056-e50e0b18f42f/blob",
+    "url": "https://www.credly.com/badges/4d1eb840-d4a5-49e8-a7bb-a87a83bb658b",
+    "description": "Complete the Deploy Gemini with Workspace Data Sources and Model Armor skill badge to demonstrate your proficiency in deploying a secure Gemini environment for Cymbal Bank."
+  },
+  {
+    "name": "AWS Partner: Generative AI Essentials",
+    "issuer": "Amazon Web Services Training and Certification",
+    "kind": "learning",
+    "level": "",
+    "date": "Nov 2023",
+    "issued": "2023-11-20",
+    "image": "https://images.credly.com/size/160x160/images/4b547104-5ce9-43d5-8708-a7abb4b0c7ec/blob",
+    "url": "https://www.credly.com/badges/6c95ae68-ef3d-4b38-9f53-8add346ca1a6",
+    "description": "Earners of this badge are individuals at AWS Partners or Amazon employees who have demonstrated a foundational knowledge of AWS Generative AI Essentials Business Skill"
+  },
+  {
+    "name": "AWS Partner: Cloud Economics Essentials",
+    "issuer": "Amazon Web Services Training and Certification",
+    "kind": "learning",
+    "level": "",
+    "date": "Jul 2023",
+    "issued": "2023-07-18",
+    "image": "https://images.credly.com/size/160x160/images/1ba189ae-4afb-4c3b-ae89-f3da3c054f05/blob",
+    "url": "https://www.credly.com/badges/df21c04e-0fd3-4a85-bb50-d8cc237af792",
+    "description": "Earners of this badge are AWS Partners who have demonstrated knowledge of cost savings and data center economics in relation to cloud computing."
+  },
+  {
+    "name": "AWS Partner: Technical Accredited",
+    "issuer": "Amazon Web Services Training and Certification",
+    "kind": "learning",
+    "level": "",
+    "date": "Jul 2023",
+    "issued": "2023-07-13",
+    "image": "https://images.credly.com/size/160x160/images/8f006312-3154-45bf-a845-4a043641e83c/blob",
+    "url": "https://www.credly.com/badges/aabd30d5-7bab-4f82-888c-9bf81ed9dbc3",
+    "description": "Earners of this badge are AWS Partners who have developed fundamental, technical knowledge of AWS cloud computing, global infrastructure, services, solutions, migration and security."
+  },
+  {
+    "name": "HashiCorp Certified: Terraform Associate (003)",
+    "issuer": "IBM Professional Certification",
+    "kind": "certification",
+    "level": "Foundational",
+    "date": "Jul 2023",
+    "issued": "2023-07-08",
+    "image": "https://images.credly.com/size/160x160/images/0dc62494-dc94-469a-83af-e35309f27356/blob",
+    "url": "https://www.credly.com/badges/065473ab-bbd5-43a5-b3f2-409c170ff5e8",
+    "description": "Earners of the HashiCorp Certified: Terraform Associate certification know the basic concepts, skills, and use cases associated with open source HashiCorp Terraform."
+  },
+  {
+    "name": "LFD102: A Beginner's Guide to Open Source Software Development",
+    "issuer": "The Linux Foundation",
+    "kind": "learning",
+    "level": "Foundational",
+    "date": "Dec 2022",
+    "issued": "2022-12-29",
+    "image": "https://images.credly.com/size/160x160/images/e99e035b-06c9-4a97-b96e-2cad2756180c/blob",
+    "url": "https://www.credly.com/badges/8b68b824-b56c-4b8a-9107-2a6290c56351",
+    "description": "Earners of the LFD102: A Beginner's Guide to Open Source Software Development badge understand the key concepts in developing open source software. They can explain what OSS is, present its benefits, and discuss successful OSS projects."
+  },
+  {
+    "name": "Kong Gateway Foundations",
+    "issuer": "Kong",
+    "kind": "learning",
+    "level": "Foundational",
+    "date": "Nov 2022",
+    "issued": "2022-11-30",
+    "image": "https://images.credly.com/size/160x160/images/56f72d46-7265-43f9-be24-9ef7b7f9e087/blob",
+    "url": "https://www.credly.com/badges/edef665b-29ce-4e23-a420-0f62ee61a64d",
+    "description": "Earners of the Kong Gateway Foundations badge have demonstrated competence, through a series of modules and lab exercises, in the basic fundamental concepts of installing Kong Gateway."
+  },
+  {
+    "name": "Verified International Academic Qualifications",
+    "issuer": "World Education Services",
+    "kind": "learning",
+    "level": "",
+    "date": "Oct 2022",
+    "issued": "2022-10-17",
+    "image": "https://images.credly.com/size/160x160/images/c4569922-64bd-4bb9-9eda-a37736389d26/image.png",
+    "url": "https://www.credly.com/badges/eaf9b5c9-a233-4c03-94c0-00f3fb278f88",
+    "description": "This badge: Indicates that World Education Services (WES) has evaluated the associated credential on behalf of the holder. Verifies the authenticity of the claimed credential."
+  },
+  {
+    "name": "Microsoft Certified: Azure Administrator Associate",
+    "issuer": "Microsoft",
+    "kind": "certification",
+    "level": "",
+    "date": "Sep 2022",
+    "issued": "2022-09-17",
+    "image": "https://images.credly.com/size/160x160/images/336eebfc-0ac3-4553-9a67-b402f491f185/azure-administrator-associate-600x600.png",
+    "url": "https://www.credly.com/badges/115dbb1c-9fb1-47bb-a470-6767911194bf",
+    "description": "Earning Azure Administrator Associate certification validates the skills and knowledge to implement, manage, and monitor an organization’s Microsoft Azure environment."
+  },
+  {
+    "name": "CKA: Certified Kubernetes Administrator",
+    "issuer": "The Linux Foundation",
+    "kind": "certification",
+    "level": "Intermediate",
+    "date": "Aug 2022",
+    "issued": "2022-08-17",
+    "image": "https://images.credly.com/size/160x160/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png",
+    "url": "https://www.credly.com/badges/12d4e429-480a-4375-aef1-858ac1479a13",
+    "description": "Earners of this designation demonstrated the skills, knowledge and competencies to perform the responsibilities of a Kubernetes Administrator."
+  }
+]
