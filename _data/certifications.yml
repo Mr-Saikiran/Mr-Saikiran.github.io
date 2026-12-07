@@ -1,8 +1,4 @@
-# Certificates that are NOT on Credly (Credly badges sync automatically into badges.json).
+# Certificates that are NOT on Credly (Credly badges, including its "Other" tab,
+# sync automatically into badges.json).
 # Fields: name, issuer, date, url, image (optional), description
-- name: "Microsoft Applied Skills: Accelerate AI-assisted development by using GitHub Copilot"
-  issuer: Microsoft
-  date: ""
-  url: https://learn.microsoft.com/en-us/credentials/applied-skills/accelerate-app-development-by-using-github-copilot/
-  image: https://images.credly.com/size/160x160/images/2c996984-26ea-4271-97d7-892a9ddc48c9/converted20260407-33-5cf4p2.png
-  description: Demonstrates using GitHub Copilot to speed up coding, testing and documentation with AI assistance.
+[]
