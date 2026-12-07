@@ -3,7 +3,7 @@ name: Update Credly Badges
 on:
   schedule:
     # Runs every Saturday 5:05 PM
-    - cron: "5 17 * 6 *"
+    - cron: "5 17 * * 6"
   workflow_dispatch: # Run workflow manually
 permissions:
   contents: write # To write the generated contents to the readme

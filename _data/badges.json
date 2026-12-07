@@ -1,5 +1,16 @@
 [
   {
+    "name": "Claude Certified Architect - Professional",
+    "issuer": "Anthropic",
+    "kind": "certification",
+    "level": "Intermediate",
+    "date": "Dec 2026",
+    "issued": "2026-12-06",
+    "image": "https://images.credly.com/size/160x160/images/7583afbc-4aab-4c7d-8af4-d9af72786ab3/blob",
+    "url": "https://www.credly.com/badges/2413fc63-c41e-4d72-a015-734e1507d8cd",
+    "description": "The Claude Certified Architect – Professional credential is designed for experienced solution architects."
+  },
+  {
     "name": "Accelerate Development with Antigravity",
     "issuer": "Google Cloud",
     "kind": "learning",
