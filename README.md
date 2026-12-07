@@ -74,8 +74,17 @@
 
 ## Credly badges 🏅
 <!--START_SECTION:badges-->
+[![Claude Certified Architect - Professional](https://images.credly.com/size/80x80/images/7583afbc-4aab-4c7d-8af4-d9af72786ab3/blob)](https://www.credly.com/badges/2413fc63-c41e-4d72-a015-734e1507d8cd)
+[![Accelerate Development with Antigravity](https://images.credly.com/size/80x80/images/9a9bd5ca-b41b-41ed-82ad-43968d960f62/blob)](https://www.credly.com/badges/c2e166af-b688-46b6-a91a-3df7b333b322)
+[![Add Agents to Gemini](https://images.credly.com/size/80x80/images/669a5a5c-066c-4052-8864-ac73afc8bd7f/blob)](https://www.credly.com/badges/c7278906-5ed6-44f0-b8d8-54260488ec3c)
+[![Certified Partner Specialist Gemini Enterprise Agent Development](https://images.credly.com/size/80x80/images/73e93208-0df3-435d-b58c-07c8ee6019d9/blob)](https://www.credly.com/badges/7fb88413-8796-4390-86d8-0ec7bea56c79)
+[![Certified Partner Specialist Gemini Enterprise Deployment](https://images.credly.com/size/80x80/images/f874c419-9e95-4db2-85f9-4e45b89833f5/blob)](https://www.credly.com/badges/1dfed30f-607f-406d-8b7c-46f38086daf5)
+[![Deploy an Agent with Agent Development Kit (ADK)](https://images.credly.com/size/80x80/images/e9c45e2a-a48e-4686-99df-7de0ccd6dae7/blob)](https://www.credly.com/badges/9fbeefbb-bd5e-4af1-b3c8-3d3d76b70aa5)
+[![Evaluate and Improve Agent Development Kit Agents](https://images.credly.com/size/80x80/images/b1800059-b7de-4065-851d-678287ea0720/blob)](https://www.credly.com/badges/1c3f7650-7a41-49c0-80f1-2fa042d8ce73)
+[![Govern Agent Access with Gemini platform](https://images.credly.com/size/80x80/images/fcd340b4-b148-4cd0-9d94-cb9957668ab3/blob)](https://www.credly.com/badges/941c7c78-dd41-4d7c-aaaf-1c8cb62c880b)
+[![AI Agents with LangGraph](https://images.credly.com/size/80x80/images/68888f49-5fe0-411e-9085-27feb97e6b67/b0e491a0-b418-465b-8539-c77a07337097.png)](https://www.credly.com/badges/32b204ac-8f95-4db6-a97a-5af3dca08543)
 [![Agentic AI Production](https://images.credly.com/size/80x80/images/7b36809e-de57-4fad-aead-ed5dc35b77ba/f21f0246-ff2c-456f-884b-08120e9a7dd8.png)](https://www.credly.com/badges/5f18cf63-2a80-47e6-9619-67d4f7d13012)
-[![Deploy Gemini Enterprise with Workspace Data Sources and Model Armor](https://images.credly.com/size/80x80/images/d82b7124-5d8a-4bb9-a3c0-7220e172f948/blob)](https://www.credly.com/badges/4d1eb840-d4a5-49e8-a7bb-a87a83bb658b)
+[![Deploy Gemini with Workspace Data Sources and Model Armor](https://images.credly.com/size/80x80/images/91c79b65-3aab-4bcb-b056-e50e0b18f42f/blob)](https://www.credly.com/badges/4d1eb840-d4a5-49e8-a7bb-a87a83bb658b)
 [![AWS Partner: Generative AI Essentials - Training Badge](https://images.credly.com/size/80x80/images/4b547104-5ce9-43d5-8708-a7abb4b0c7ec/blob)](https://www.credly.com/badges/6c95ae68-ef3d-4b38-9f53-8add346ca1a6)
 [![AWS Partner: Cloud Economics Essentials - Training Badge](https://images.credly.com/size/80x80/images/1ba189ae-4afb-4c3b-ae89-f3da3c054f05/blob)](https://www.credly.com/badges/df21c04e-0fd3-4a85-bb50-d8cc237af792)
 [![AWS Partner: Technical Accredited - Training Badge](https://images.credly.com/size/80x80/images/8f006312-3154-45bf-a845-4a043641e83c/blob)](https://www.credly.com/badges/aabd30d5-7bab-4f82-888c-9bf81ed9dbc3)
@@ -85,6 +94,9 @@
 [![CKA: Certified Kubernetes Administrator](https://images.credly.com/size/80x80/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png)](https://www.credly.com/badges/12d4e429-480a-4375-aef1-858ac1479a13)
 [![HashiCorp Certified: Terraform Associate (003)](https://images.credly.com/size/80x80/images/0dc62494-dc94-469a-83af-e35309f27356/blob)](https://www.credly.com/badges/065473ab-bbd5-43a5-b3f2-409c170ff5e8)
 [![Microsoft Certified: Azure Administrator Associate](https://images.credly.com/size/80x80/images/336eebfc-0ac3-4553-9a67-b402f491f185/azure-administrator-associate-600x600.png)](https://www.credly.com/badges/115dbb1c-9fb1-47bb-a470-6767911194bf)
+[![OpenAI Cyber Deployment Practitioner](https://images.credly.com/size/80x80/images/8d51bdab-a9ac-4252-8a3c-0f03dae1f79a/0ec6055102ac8961bab9481eebd9821c_cached_image_20261207-32-ldz9q7.png)](https://www.credly.com/users/m-saikiran/badges)
+[![Codex Solutions Practitioner](https://images.credly.com/size/80x80/images/4d11e417-9214-484e-a73b-5df6ff6914e6/3bc4972484433ddfe829842f83db5257_cached_image_20261207-32-zzp5qj.png)](https://www.credly.com/users/m-saikiran/badges)
+[![OpenAI Consultative Solutions Practitioner](https://images.credly.com/size/80x80/images/280373d8-5d14-481b-9ceb-cfad9234801d/2f9b244bc2160d081ef2a2a9a62eecae_cached_image_20261207-33-eoajok.png)](https://www.credly.com/users/m-saikiran/badges)
 [![Microsoft Applied Skills: Accelerate AI-assisted development by using GitHub Copilot](https://images.credly.com/size/80x80/images/2c996984-26ea-4271-97d7-892a9ddc48c9/converted20260407-33-5cf4p2.png)](https://www.credly.com/users/m-saikiran/badges)
 <!--END_SECTION:badges-->
 
