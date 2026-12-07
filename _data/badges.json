@@ -99,6 +99,39 @@
     "description": "The holder of this badge has completed the following course by O'Reilly Media, Inc. The holder of this badge is capable of designing, building, and evaluating sophisticated AI agents using LangGraph, Python, and OpenAI."
   },
   {
+    "name": "OpenAI Cyber Deployment Practitioner",
+    "issuer": "OpenAI Partner Network",
+    "kind": "certification",
+    "level": "",
+    "date": "Aug 2026",
+    "issued": "2026-08-26",
+    "image": "https://images.credly.com/size/160x160/images/8d51bdab-a9ac-4252-8a3c-0f03dae1f79a/0ec6055102ac8961bab9481eebd9821c_cached_image_20261207-32-ldz9q7.png",
+    "url": "https://www.credential.net/195998046",
+    "description": "Recognizes the ability to scope, govern, evaluate, and communicate evidence from bounded Codex Security workflows for authorized defensive cyber work."
+  },
+  {
+    "name": "Codex Solutions Practitioner",
+    "issuer": "OpenAI Partner Network",
+    "kind": "certification",
+    "level": "",
+    "date": "Aug 2026",
+    "issued": "2026-08-25",
+    "image": "https://images.credly.com/size/160x160/images/4d11e417-9214-484e-a73b-5df6ff6914e6/3bc4972484433ddfe829842f83db5257_cached_image_20261207-32-zzp5qj.png",
+    "url": "https://www.credential.net/195998042",
+    "description": "Recognizes seller-level judgment to qualify, position, and recommend a focused Codex evaluation around a customer's software-delivery workflow."
+  },
+  {
+    "name": "OpenAI Consultative Solutions Practitioner",
+    "issuer": "OpenAI Partner Network",
+    "kind": "certification",
+    "level": "",
+    "date": "Aug 2026",
+    "issued": "2026-08-25",
+    "image": "https://images.credly.com/size/160x160/images/280373d8-5d14-481b-9ceb-cfad9234801d/2f9b244bc2160d081ef2a2a9a62eecae_cached_image_20261207-33-eoajok.png",
+    "url": "https://www.credential.net/195998045",
+    "description": "Recognizes the ability to qualify AI opportunities, shape priority use cases and value hypotheses, map likely OpenAI solution paths, and recommend next steps."
+  },
+  {
     "name": "Agentic AI Production",
     "issuer": "O'Reilly Media",
     "kind": "learning",
@@ -119,6 +152,17 @@
     "image": "https://images.credly.com/size/160x160/images/91c79b65-3aab-4bcb-b056-e50e0b18f42f/blob",
     "url": "https://www.credly.com/badges/4d1eb840-d4a5-49e8-a7bb-a87a83bb658b",
     "description": "Complete the Deploy Gemini with Workspace Data Sources and Model Armor skill badge to demonstrate your proficiency in deploying a secure Gemini environment for Cymbal Bank."
+  },
+  {
+    "name": "Microsoft Applied Skills: Accelerate AI-assisted development by using GitHub Copilot",
+    "issuer": "Microsoft",
+    "kind": "certification",
+    "level": "",
+    "date": "Apr 2026",
+    "issued": "2026-04-03",
+    "image": "https://images.credly.com/size/160x160/images/2c996984-26ea-4271-97d7-892a9ddc48c9/converted20260407-33-5cf4p2.png",
+    "url": "https://learn.microsoft.com/api/credentials/share/en-us/SaikiranM-9000/3B3DF20581E5FC4F?sharingId=2942B70DD95D0F24",
+    "description": "To earn this credential, learners demonstrate the ability to accelerate app development by using GitHub Copilot. Candidates should have familiarity with Visual Studio Code and GitHub, and should have experience developing apps by using C#."
   },
   {
     "name": "AWS Partner: Generative AI Essentials",
