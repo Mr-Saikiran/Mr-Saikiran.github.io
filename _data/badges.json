@@ -33,26 +33,26 @@
     "description": "Complete the Add Agents to Gemini skill badge to demonstrate your ability to add agents to Gemini. You will build an agent with Agent Designer."
   },
   {
-    "name": "Certified Partner Specialist Gemini Enterprise Agent Development",
+    "name": "Certified partner specialist Gemini Agent development",
     "issuer": "Google Cloud",
     "kind": "certification",
     "level": "Advanced",
     "date": "Nov 2026",
     "issued": "2026-11-24",
-    "image": "https://images.credly.com/size/160x160/images/73e93208-0df3-435d-b58c-07c8ee6019d9/blob",
+    "image": "https://images.credly.com/size/160x160/images/28f0d4be-50e2-4d1d-99d3-603e559f7440/blob",
     "url": "https://www.credly.com/badges/7fb88413-8796-4390-86d8-0ec7bea56c79",
-    "description": "The Certified Partner Specialist: Gemini Enterprise Agent Development certification demonstrates a specialty in working with coding agents using agent-specific skills, building agents using Agent Development Kit (ADK), enhancing their…"
+    "description": "The Certified Partner Specialist: Gemini Agent Development certification demonstrates a specialty in working with coding agents using agent-specific skills, building agents using Agent Development Kit (ADK), enhancing their capabilities…"
   },
   {
-    "name": "Certified Partner Specialist Gemini Enterprise Deployment",
+    "name": "Certified Partner Specialist Gemini Deployment",
     "issuer": "Google Cloud",
     "kind": "certification",
     "level": "Advanced",
     "date": "Nov 2026",
     "issued": "2026-11-24",
-    "image": "https://images.credly.com/size/160x160/images/f874c419-9e95-4db2-85f9-4e45b89833f5/blob",
+    "image": "https://images.credly.com/size/160x160/images/44bd72a6-e2dd-41f6-aa47-01e904f6fc3b/blob",
     "url": "https://www.credly.com/badges/1dfed30f-607f-406d-8b7c-46f38086daf5",
-    "description": "The Certified Partner Specialist: Gemini Enterprise Deployment certification demonstrates a specialty in preparing for and delivering Gemini Enterprise deployments, including configuring identity providers, data stores & connectors,…"
+    "description": "The Certified Partner Specialist: Gemini Deployment credential demonstrates a specialty in preparing for and delivering Gemini deployments, including configuring identity providers, data stores & connectors, integrating existing agents,…"
   },
   {
     "name": "Deploy an Agent with Agent Development Kit (ADK)",
@@ -204,7 +204,7 @@
     "level": "Foundational",
     "date": "Jul 2023",
     "issued": "2023-07-08",
-    "image": "https://images.credly.com/size/160x160/images/0dc62494-dc94-469a-83af-e35309f27356/blob",
+    "image": "https://images.credly.com/size/160x160/images/6727cc49-654e-4d0d-8f17-0baa5e1be7f1/blob",
     "url": "https://www.credly.com/badges/065473ab-bbd5-43a5-b3f2-409c170ff5e8",
     "description": "Earners of the HashiCorp Certified: Terraform Associate certification know the basic concepts, skills, and use cases associated with open source HashiCorp Terraform."
   },
