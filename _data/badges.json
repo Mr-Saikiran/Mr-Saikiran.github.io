@@ -1,5 +1,27 @@
 [
   {
+    "name": "OpenAI Advanced API Practitioner",
+    "issuer": "OpenAI Partner Network",
+    "kind": "certification",
+    "level": "",
+    "date": "Dec 2026",
+    "issued": "2026-12-22",
+    "image": "https://images.credly.com/size/160x160/images/bb53514c-2ae6-499c-b7c0-32a81741bf33/759fd6e529449479a8c4367c939f20bf_cached_image_20261222-32-aebl9l.png",
+    "url": "https://www.credential.net/205009673",
+    "description": "Earners of this badge have completed practitioner training across consultative solutions, technical solution planning, API deployment, and Codex deployment, including a capstone project and final exam."
+  },
+  {
+    "name": "OpenAI Advanced Codex Practitioner",
+    "issuer": "OpenAI Partner Network",
+    "kind": "certification",
+    "level": "",
+    "date": "Dec 2026",
+    "issued": "2026-12-22",
+    "image": "https://images.credly.com/size/160x160/images/c5c3fc13-6a02-4557-a915-2c862ca86faf/e40cdb032f0526af774d54961f8fd0fc_cached_image_20261222-31-ie60zw.png",
+    "url": "https://www.credential.net/205000330",
+    "description": "Earners of this badge have completed practitioner training across consultative solutions, technical solution planning, Codex solutions, and Codex deployment, including a capstone project and Codex exam."
+  },
+  {
     "name": "Claude Certified Architect - Professional",
     "issuer": "Anthropic",
     "kind": "certification",
