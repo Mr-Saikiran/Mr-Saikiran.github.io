@@ -16,6 +16,11 @@ from pathlib import Path
 USER = sys.argv[1] if len(sys.argv) > 1 else "m-saikiran"
 OUT = Path(__file__).resolve().parent.parent / "_data" / "badges.json"
 MAX_DESC = 240
+# Badges the issuer renamed but Credly still lists under the old name.
+# An entry stops matching once Credly catches up.
+NAME_OVERRIDES = {
+    "OpenAI Cyber Deployment Practitioner": "OpenAI Cyber Architect Practitioner",
+}
 
 
 def get_json(url):
@@ -126,6 +131,8 @@ def main():
     raw = [b for b in fetch_all(USER) if b.get("public", True) and b.get("state") == "accepted"]
     external = [b for b in fetch_external(USER) if b.get("public", True)]
     badges = [convert(b) for b in raw] + [convert_external(b) for b in external]
+    for b in badges:
+        b["name"] = NAME_OVERRIDES.get(b["name"], b["name"])
     badges.sort(key=lambda b: b["issued"], reverse=True)
     if not badges:
         sys.exit("No badges returned from Credly; leaving the data file unchanged.")
